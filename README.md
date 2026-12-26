@@ -1,5 +1,7 @@
 # ליגת המילים ⚽
 
+**לשחק עכשיו:** https://yoavlevenberg.github.io/word-league/
+
 משחק כדורגל ללימוד אוצר מילים באנגלית (אנגלית → עברית), לשחקן יחיד, בדפדפן. עובד בטלפון ובמחשב, בלי התקנה ובלי הרשמה.
 
 *A football-themed vocabulary game for Hebrew speakers learning English. Single HTML file, no dependencies.*
